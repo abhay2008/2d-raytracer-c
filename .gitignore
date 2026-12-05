@@ -1,0 +1,7 @@
+raylib_pkg/
+raytrace2d
+*.o
+*.out
+output.png
+output.ppm
+.DS_Store
