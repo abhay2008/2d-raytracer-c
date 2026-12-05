@@ -1,6 +1,6 @@
 # 2D Ray Tracing in C (Raylib)
 
-A clean, single-file interactive 2D ray tracer written in C with **Raylib** (`800×800` native canvas, `60 FPS`), designed for 1st-semester computer science / graphics coursework and viva presentations. Every frame updates a CPU pixel buffer on demand via a dirty flag and streams it to a GPU texture, casting analytic shadow rays against circles and axis-aligned boxes with inverse-square point-light attenuation.
+A clean, single-file interactive 2D ray tracer written in C with **Raylib** (`800×800` native canvas, `60 FPS`), designed for 1st-semester PLC work and viva presentations. Every frame updates a CPU pixel buffer on demand via a dirty flag and streams it to a GPU texture, casting analytic shadow rays against circles and axis-aligned boxes with inverse-square point-light attenuation.
 
 ---
 
